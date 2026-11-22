@@ -1,0 +1,29 @@
+# Pelagic-Globe — Architecture, Modules & Validation
+
+**Version**: `1.1.0`  
+**Repository**: `crvscience-pelagic-globe`
+
+## Source Modules (`src/`)
+- `src/app.rs`
+- `src/coastlines.rs`
+- `src/currents.rs`
+- `src/enso.rs`
+- `src/globe_wgsl.rs`
+- `src/icon.rs`
+- `src/lib.rs`
+- `src/main.rs`
+- `src/raster.rs`
+- `src/spilhaus.rs`
+- `src/storage.rs`
+
+## Test Suites (`tests/`)
+- Inline `#[cfg(test)]` unit tests in `src/`
+
+## Preprints & Documentation
+- Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
+- Preprint PDF: `Preprints/pelagic-globe-3d-ocean-spilhaus-enso.pdf`
+
+## Standard Build & Test
+```bash
+cargo test --release
+```
