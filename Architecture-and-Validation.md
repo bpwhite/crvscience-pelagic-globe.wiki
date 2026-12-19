@@ -10,9 +10,11 @@
 - `src/enso.rs`
 - `src/globe_wgsl.rs`
 - `src/icon.rs`
+- `src/kinematics.rs`
 - `src/lib.rs`
 - `src/main.rs`
 - `src/raster.rs`
+- `src/spectral.rs`
 - `src/spilhaus.rs`
 - `src/storage.rs`
 
