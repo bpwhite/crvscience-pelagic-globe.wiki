@@ -17,6 +17,7 @@
 - `src/spectral.rs`
 - `src/spilhaus.rs`
 - `src/storage.rs`
+- `src/thermodynamics.rs`
 
 ## Test Suites (`tests/`)
 - Inline `#[cfg(test)]` unit tests in `src/`
